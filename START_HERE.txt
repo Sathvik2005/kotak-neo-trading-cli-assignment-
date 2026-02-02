@@ -1,0 +1,282 @@
+╔════════════════════════════════════════════════════════════════════════════╗
+║                                                                            ║
+║                     🚀 KOTAK NEO OCO TRADING CLI 🚀                       ║
+║                                                                            ║
+║                         >>> START HERE <<<                                 ║
+║                                                                            ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+
+┌────────────────────────────────────────────────────────────────────────────┐
+│                          ⚡ INSTANT DEMO (60 SECONDS)                      │
+└────────────────────────────────────────────────────────────────────────────┘
+
+Open terminal in this folder and run:
+
+    python demo.py
+
+This will automatically demonstrate ALL features:
+  ✓ Live LTP streaming
+  ✓ OCO logic
+  ✓ Non-blocking execution
+  ✓ Statistics tracking
+
+Perfect to show interviewers! 🎥
+
+
+┌────────────────────────────────────────────────────────────────────────────┐
+│                       📚 DOCUMENTATION ROADMAP                             │
+└────────────────────────────────────────────────────────────────────────────┘
+
+Choose your path:
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃  👤 I HAVE AN INTERVIEW SOON                                            ┃
+┃  ────────────────────────────────────────────────────────────────────   ┃
+┃                                                                          ┃
+┃  Read this first: INTERVIEW_GUIDE.md                                    ┃
+┃                                                                          ┃
+┃  Then run: python demo.py                                               ┃
+┃                                                                          ┃
+┃  Time needed: 30 minutes to feel confident                              ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃  🔍 I WANT TO UNDERSTAND THE ARCHITECTURE                               ┃
+┃  ────────────────────────────────────────────────────────────────────   ┃
+┃                                                                          ┃
+┃  Read this first: ARCHITECTURE.txt                                      ┃
+┃                                                                          ┃
+┃  Then read: README.md                                                   ┃
+┃                                                                          ┃
+┃  Time needed: 20 minutes                                                ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃  💻 I WANT TO USE/MODIFY THE CODE                                       ┃
+┃  ────────────────────────────────────────────────────────────────────   ┃
+┃                                                                          ┃
+┃  Read this first: PROJECT_SUMMARY.md                                    ┃
+┃                                                                          ┃
+┃  Then explore: neo_oco_cli.py (main code)                               ┃
+┃                                                                          ┃
+┃  Time needed: 15 minutes                                                ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃  📊 I WANT A QUICK OVERVIEW                                             ┃
+┃  ────────────────────────────────────────────────────────────────────   ┃
+┃                                                                          ┃
+┃  Read this first: VISUAL_OVERVIEW.txt                                   ┃
+┃                                                                          ┃
+┃  Then run: python demo.py                                               ┃
+┃                                                                          ┃
+┃  Time needed: 10 minutes                                                ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
+
+┌────────────────────────────────────────────────────────────────────────────┐
+│                        🎯 COMPLETE FILE GUIDE                              │
+└────────────────────────────────────────────────────────────────────────────┘
+
+📂 CORE APPLICATION (Use these files)
+  ├─ neo_oco_cli.py           Main CLI application (500+ lines)
+  ├─ mock_neo_api.py          API simulator for testing
+  └─ config.py                Configuration settings
+
+🧪 TESTING & DEMO (Run these)
+  ├─ demo.py                  ⭐ Automated demo (run this first!)
+  ├─ test_cli.py              Unit tests
+  └─ setup.bat                Windows setup script
+
+📚 DOCUMENTATION (Read these)
+  ├─ INTERVIEW_GUIDE.md       ⭐ How to present in interview
+  ├─ ARCHITECTURE.txt         Visual architecture diagrams
+  ├─ VISUAL_OVERVIEW.txt      High-level overview
+  ├─ PROJECT_SUMMARY.md       Quick start guide
+  └─ README.md                Complete technical docs
+
+⚙️ CONFIGURATION (Optional)
+  ├─ requirements.txt         Python dependencies
+  └─ .env.example            Configuration template
+
+
+┌────────────────────────────────────────────────────────────────────────────┐
+│                         🚀 3-MINUTE QUICK START                            │
+└────────────────────────────────────────────────────────────────────────────┘
+
+1. Test Mock API (verify everything works)
+   
+   python mock_neo_api.py
+   
+   Expected: ✅ Mock API working correctly
+
+
+2. Run Automated Demo (see all features)
+   
+   python demo.py
+   
+   Watch: ~90 seconds of automated trading demo
+
+
+3. Try Interactive Mode (optional)
+   
+   python neo_oco_cli.py
+   
+   Input: RELIANCE, B, 50, 10, 20
+   Then: stats
+   Then: exit
+
+
+✅ If all three work, you're ready for the interview!
+
+
+┌────────────────────────────────────────────────────────────────────────────┐
+│                      🎤 INTERVIEW PREPARATION (15 MINS)                    │
+└────────────────────────────────────────────────────────────────────────────┘
+
+Minimum Preparation:
+
+  1. Read: INTERVIEW_GUIDE.md                              [10 mins]
+  2. Run: python demo.py (2-3 times)                       [5 mins]
+  3. Practice: Explain architecture in 60 seconds          [5 mins]
+
+You'll be ready to:
+  ✓ Demo the working solution
+  ✓ Explain architecture confidently
+  ✓ Answer technical questions
+  ✓ Discuss design decisions
+
+
+Recommended Preparation:
+
+  1. All of above                                          [20 mins]
+  2. Read: ARCHITECTURE.txt                                [10 mins]
+  3. Review: Key code sections in neo_oco_cli.py           [10 mins]
+  4. Run: python test_cli.py                               [5 mins]
+
+You'll be ready to:
+  ✓ Everything above, PLUS
+  ✓ Walk through code line-by-line
+  ✓ Discuss testing strategy
+  ✓ Answer advanced questions
+
+
+┌────────────────────────────────────────────────────────────────────────────┐
+│                         💡 KEY SELLING POINTS                              │
+└────────────────────────────────────────────────────────────────────────────┘
+
+When presenting, emphasize:
+
+  1. NON-BLOCKING ARCHITECTURE
+     "Main thread never waits - immediately accepts new trades"
+
+  2. THREADING MODEL
+     "Thread-per-trade with proper synchronization"
+
+  3. OCO IMPLEMENTATION
+     "Manual OCO logic shows systems understanding"
+
+  4. PRODUCTION QUALITY
+     "Config, logging, tests, error handling - not toy code"
+
+  5. TESTABILITY
+     "Mock API means anyone can test without credentials"
+
+
+┌────────────────────────────────────────────────────────────────────────────┐
+│                        ⚡ COMMANDS CHEAT SHEET                             │
+└────────────────────────────────────────────────────────────────────────────┘
+
+# Test mock API
+python mock_neo_api.py
+
+# Run automated demo (BEST FOR INTERVIEW)
+python demo.py
+
+# Run unit tests
+python test_cli.py
+
+# Start interactive CLI
+python neo_oco_cli.py
+
+# Setup (Windows)
+setup.bat
+
+# Install dependencies
+pip install -r requirements.txt
+
+
+┌────────────────────────────────────────────────────────────────────────────┐
+│                      ❓ TROUBLESHOOTING                                    │
+└────────────────────────────────────────────────────────────────────────────┘
+
+Problem: Import errors
+Fix:     pip install python-dotenv
+
+Problem: Mock API fails
+Fix:     Check mock_neo_api.py exists in same folder
+
+Problem: CLI hangs
+Fix:     Press Ctrl+C, then type 'exit'
+
+Problem: Tests fail
+Fix:     Read error messages (they're descriptive)
+
+Problem: Demo doesn't run
+Fix:     Make sure neo_oco_cli.py and mock_neo_api.py exist
+
+
+┌────────────────────────────────────────────────────────────────────────────┐
+│                         ✅ PRE-INTERVIEW CHECKLIST                         │
+└────────────────────────────────────────────────────────────────────────────┘
+
+Technical:
+  [ ] python demo.py works successfully
+  [ ] python test_cli.py shows all tests passing
+  [ ] python mock_neo_api.py shows "working correctly"
+
+Knowledge:
+  [ ] Can explain architecture in 60 seconds
+  [ ] Know why threading (not asyncio)
+  [ ] Understand OCO implementation
+  [ ] Can discuss thread safety
+
+Presentation:
+  [ ] Read INTERVIEW_GUIDE.md
+  [ ] Practiced demo flow
+  [ ] Prepared 2-3 enhancement ideas
+  [ ] Ready to walk through code
+
+
+┌────────────────────────────────────────────────────────────────────────────┐
+│                          🏆 YOU'VE GOT THIS!                               │
+└────────────────────────────────────────────────────────────────────────────┘
+
+This solution demonstrates:
+  ✅ Systems thinking (architecture)
+  ✅ Production quality (code structure)
+  ✅ Testing mindset (mock API + unit tests)
+  ✅ Documentation skills (comprehensive docs)
+  ✅ Domain knowledge (OCO, P&L, trading)
+
+You're not just an "API user" - you're a systems thinker! 💪
+
+
+╔════════════════════════════════════════════════════════════════════════════╗
+║                                                                            ║
+║                   🎯 NEXT STEP: RUN python demo.py                        ║
+║                                                                            ║
+║                  Takes 90 seconds. Shows everything.                       ║
+║                                                                            ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+
+═══════════════════════════════════════════════════════════════════════════════
+
+                              GOOD LUCK! 🚀
+
+                   Built for the Kotak Neo interview
+                          February 2026
+
+═══════════════════════════════════════════════════════════════════════════════

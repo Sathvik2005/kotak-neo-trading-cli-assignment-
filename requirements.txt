@@ -1,0 +1,18 @@
+# Kotak Neo Trading CLI - Requirements
+# =====================================
+
+# Core dependencies
+python-dotenv>=1.0.0    # Environment variable management
+flask>=3.0.0            # Web framework for UI
+flask-cors>=4.0.0       # CORS support
+
+# Optional: Real Kotak Neo SDK (uncomment when ready)
+# neo-api-client>=1.0.0
+
+# Optional: Enhanced display (for colored output)
+# colorama>=0.4.6
+
+# Development dependencies (optional)
+# pytest>=7.4.0          # For unit tests
+# black>=23.0.0          # Code formatting
+# pylint>=2.17.0         # Linting
